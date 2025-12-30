@@ -1,0 +1,7 @@
+S:\Projeto 2\Projeto 2\obj\Debug\Projeto 2.csproj.AssemblyReference.cache
+S:\Projeto 2\Projeto 2\obj\Debug\Projeto 2.csproj.CoreCompileInputs.cache
+S:\Projeto 2\Projeto 2\bin\Debug\Projeto 2.pdb
+S:\Projeto 2\Projeto 2\obj\Debug\Projeto 2.pdb
+S:\Projeto 2\Projeto 2\bin\Debug\Projeto 2.exe.config
+S:\Projeto 2\Projeto 2\bin\Debug\Projeto 2.exe
+S:\Projeto 2\Projeto 2\obj\Debug\Projeto 2.exe

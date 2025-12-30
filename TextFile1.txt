@@ -1,0 +1,29 @@
+﻿ int maior = numsorted[0];
+            int menor = numsorted[0];
+
+            if (numsorted[1] > maior) maior = numsorted[1];
+            if (numsorted[1] < menor) menor = numsorted[1];
+
+            if (numsorted[2] > maior) maior = numsorted[2];
+            if (numsorted[2] < menor) menor = numsorted[2];
+
+            if (numsorted[3] > maior) maior = numsorted[3];
+            if (numsorted[3] < menor) menor = numsorted[3];
+
+            if (numsorted[4] > maior) maior = numsorted[4];
+            if (numsorted[4] < menor) menor = numsorted[4];
+
+            if (numsorted[5] > maior) maior = numsorted[5];
+            if (numsorted[5] < menor) menor = numsorted[5];
+
+            if (numsorted[6] > maior) maior = numsorted[6];
+            if (numsorted[6] < menor) menor = numsorted[6];
+
+            if (numsorted[7] > maior) maior = numsorted[7];
+            if (numsorted[7] < menor) menor = numsorted[7];
+
+            if (numsorted[8] > maior) maior = numsorted[8];
+            if (numsorted[8] < menor) menor = numsorted[8];
+
+            if (numsorted[9] > maior) maior = numsorted[9];
+            if (numsorted[9] < menor) menor = numsorted[9];
